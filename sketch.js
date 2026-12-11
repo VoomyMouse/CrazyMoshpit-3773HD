@@ -4,7 +4,7 @@
 const INFO_URL = "https://en.wikipedia.org/wiki/Graphic_design";
 
 const LETTER_SIZE = 2.5;
-const LETTER_SIZE_MOBILE = 1.5;
+const LETTER_SIZE_MOBILE = 1.8;
 const MOBILE_BREAKPOINT = 768;
 
 const LETTER_SPEED = 4;
