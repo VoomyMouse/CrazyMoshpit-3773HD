@@ -432,7 +432,8 @@ async function toggleMusic() {
 
 
 
-// Restore music after browser navigation (IFRAME SUPPORT)
+
+// Restore music after browser navigation
 
 const MUSIC_TIME_KEY = "iframe_music_saved_time";
 
@@ -553,6 +554,7 @@ document.addEventListener("visibilitychange", () => {
     });
   }
 });
+
 
 
 // Strobe
