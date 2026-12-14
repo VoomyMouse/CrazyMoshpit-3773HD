@@ -431,18 +431,53 @@ async function toggleMusic() {
 }
 
 
+
+// Restore music after browser navigation (IFRAME SUPPORT)
+
+const MUSIC_TIME_KEY = "iframe_music_saved_time";
+
+let musicRestorePending = false;
+
+// Save music position
+function saveMusicPosition() {
+  try {
+    if (music) {
+      sessionStorage.setItem(
+        MUSIC_TIME_KEY,
+        String(music.currentTime || 0)
+      );
+    }
+  } catch (error) {}
+}
+
+
 // Restore music after browser navigation
 
 function restoreMusicAfterNavigation() {
-  if (!musicOn || !music) return;
+  if (!musicOn || !MUSIC_URL || musicRestorePending) return;
 
-  let savedTime = music.currentTime || 0;
+  musicRestorePending = true;
 
-  music.pause();
+  let savedTime = 0;
+
+  try {
+    savedTime = parseFloat(
+      sessionStorage.getItem(MUSIC_TIME_KEY) || "0"
+    ) || 0;
+  } catch (error) {}
+
+  if (music && music.currentTime > 0) {
+    savedTime = music.currentTime;
+  }
+
+  if (music) {
+    music.pause();
+  }
 
   // Create a fresh audio element
 
   let restoredMusic = new Audio();
+
   restoredMusic.loop = true;
   restoredMusic.preload = "auto";
   restoredMusic.volume = 1;
@@ -450,18 +485,29 @@ function restoreMusicAfterNavigation() {
   restoredMusic.defaultPlaybackRate = 1;
 
   restoredMusic.addEventListener("canplay", async function () {
-    if (Number.isFinite(restoredMusic.duration)) {
-      restoredMusic.currentTime = Math.min(
-        savedTime,
-        restoredMusic.duration
-      );
-    } else {
-      restoredMusic.currentTime = savedTime;
-    }
-
     try {
+      if (Number.isFinite(restoredMusic.duration)) {
+        restoredMusic.currentTime = Math.min(
+          savedTime,
+          restoredMusic.duration
+        );
+      } else {
+        restoredMusic.currentTime = savedTime;
+      }
+
       await restoredMusic.play();
-    } catch (error) {}
+
+      music = restoredMusic;
+
+    } catch (error) {
+      console.warn("Music restoration blocked:", error);
+    } finally {
+      musicRestorePending = false;
+    }
+  }, { once: true });
+
+  restoredMusic.addEventListener("error", function () {
+    musicRestorePending = false;
   }, { once: true });
 
   restoredMusic.src = MUSIC_URL;
@@ -469,6 +515,18 @@ function restoreMusicAfterNavigation() {
 
   music = restoredMusic;
 }
+
+
+// Save playback position periodically
+
+setInterval(saveMusicPosition, 1000);
+
+
+// Save before navigation
+
+window.addEventListener("pagehide", saveMusicPosition);
+
+window.addEventListener("beforeunload", saveMusicPosition);
 
 
 // Detect browser navigation
@@ -479,12 +537,23 @@ window.addEventListener("pageshow", event => {
   }
 });
 
+window.addEventListener("popstate", () => {
+  restoreMusicAfterNavigation();
+});
+
+
+// Resume music when returning to the iframe
+
 document.addEventListener("visibilitychange", () => {
   if (!document.hidden && musicOn && music && music.paused) {
     music.playbackRate = 1;
-    music.play().catch(() => {});
+
+    music.play().catch(error => {
+      console.warn("Music resume blocked:", error);
+    });
   }
 });
+
 
 // Strobe
 
