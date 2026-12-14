@@ -1,7 +1,7 @@
 
 // Moshpit settings
 
-const INFO_URL = "https://en.wikipedia.org/wiki/Graphic_design";
+const INFO_URL = "https://www.researchcatalogue.net/view/5033759/5170867";
 
 const LETTER_SIZE = 2.5;
 const LETTER_SIZE_MOBILE = 1.9;
@@ -48,12 +48,12 @@ const LETTER_FILES = [
 
 const LINKS = [
   "https://www.researchcatalogue.net/view/5033759/5183553",
-  "https://nl.wikipedia.org/wiki/Yves_Klein",
-  "https://nl.wikipedia.org/wiki/Kauw",
-  "https://en.wikipedia.org/wiki/Product_design",
-  "https://en.wikipedia.org/wiki/Karel_Martens",
-  "https://en.wikipedia.org/wiki/Wim_Crouwel",
-  "https://en.wikipedia.org/wiki/Dieter_Rams"
+  "https://www.researchcatalogue.net/view/5033759/5183555",
+  "https://www.researchcatalogue.net/view/5033759/5183559",
+  "https://www.researchcatalogue.net/view/5033759/5183560",
+  "https://www.researchcatalogue.net/view/5033759/5183562",
+  "https://www.researchcatalogue.net/view/5033759/5183563",
+  "https://www.researchcatalogue.net/view/5033759/5183564"
 ];
 
 
