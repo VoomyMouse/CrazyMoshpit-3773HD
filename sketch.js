@@ -1,1 +1,629 @@
-eval(function(p,a,c,k,e,d){e=function(c){return(c<a?'':e(parseInt(c/a)))+((c=c%a)>35?String.fromCharCode(c+29):c.toString(36))};if(!''.replace(/^/,String)){while(c--){d[e(c)]=k[c]||e(c)}k=[function(e){return d[e]}];e=function(){return'\\w+'};c=1};while(c--){if(k[c]){p=p.replace(new RegExp('\\b'+e(c)+'\\b','g'),k[c])}}return p}('7 2Z="X://W.V.U/T/S/4s";7 36=2.5;7 37=1.9;7 38=4r;7 25=4;7 2L=1.2;7 1y=0.12;7 2Q=0.9;7 I=0.12;7 2T=4q;7 2S=8;7 2U=1;7 q=1F=>1T 4p(1F,1Q.4o).1H;7 3c=q("23/3e/M.3d");7 2V=q("23/3e/1k.3d");7 1V=q("1n/c/4n.c");7 2D=q("1n/c/4m.c");7 31=q("1n/c/30.c");7 1N=q("1n/c/4l.c");7 2k=q("1n/c/4k.c");7 1w=q("4j/4i-4h.4g");7 3b=[q("17/c/m.c"),q("17/c/o.c"),q("17/c/s.c"),q("17/c/h.c"),q("17/c/p.c"),q("17/c/i.c"),q("17/c/t.c")];7 34=["X://W.V.U/T/S/4f","X://W.V.U/T/S/4e","X://W.V.U/T/S/4d","X://W.V.U/T/S/4c","X://W.V.U/T/S/4b","X://W.V.U/T/S/4a","X://W.V.U/T/S/49"];6 D=[];6 1E=[];6 M;6 d;6 16;6 H;6 O;6 18=Y;6 1c=Y;7 3a=48;7 39=47;e 1S(){M=46(3c);3b.45(1F=>{6 g=1m(1F,"");g.44();1E.24(g)})}e 43(){2d(1G.1o(N.2c||1,3));42(2f,2e);41(40);d=1T 2A(1w);d.2z=19;d.1S="2y";d.2x=1;35();32();2W()}e 1s(){Z 1o(G/3a,L/39)}e 1r(){Z G<=38?37:36}e 35(){13(6 i=0;i<1E.1q;i++){6 g=1E[i];6 x=15(G*0.2,G*0.8);6 y=15(L*0.2,L*0.8);6 2b=15(33);6 2a=15(1.5,3);D.24({g:g,2g:34[i],x:x,y:y,K:1J(2b)*2a,J:1K(2b)*2a,v:3Z,n:3Y,11:15(33),u:0})}}e 32(){6 1b=3X();1b.1D("1l-1b");16=1m(31,"3W");16.1D("30-29");16.1C("1l-28-27");16.26(1b);16.1t(()=>{N.10.2h.1H=2Z});O=1m(1N,"2X 2Y");O.1D("2Y-29");O.1C("1l-28-27");O.26(1b);O.1t(2l);H=1m(1V,"2X d");H.1D("d-29");H.1C("1l-28-27");H.26(1b);H.1t(2E)}e 2W(){6 1k=1m(2V,"3V");1k.1C("1l-1k");1k.3U("3T",2U)}e 1I(g,v){6 1B=g.1L/g.3S;Z 1B>1?[v,v/1B]:[v*1B,v]}e 3R(){6 2R=3Q/2T/ (2S /4);6 1A=1c&&3P(3O()/2R)%2===0;2P(1A);6 r=1s();6 C=1r();13(6 l 1Z D){6 n=l.n*r*C;6 v=l.v*r*C;l.x+=l.K*r*25;l.y+=l.J*r*25;l.11+=l.u;l.u*=2Q;l.u=Q(l.u,-I,I);f(l.x<n||l.x>G-n){l.K*=-1;l.x=Q(l.x,n,G-n)}f(l.y<n||l.y>L-n){l.J*=-1;l.y=Q(l.y,n,L-n)}6 g=l.g.1M;f(g.2j&&g.1L>0){6[w,h]=1I(g,v);24();3N(l.x,l.y);3M(l.11);22.3L(g,-w/2,-h/2,w,h);3K()}}2M(r,C);2K()}e 2P(1A){23(0);f(!M)Z;6 r=3J(G/M.G,L/M.L);22.2O=1A?"3I(1)":"2N";3H(M,G/2,L/2,M.G*r,M.L*r);22.2O="2N"}e 2M(r,C){13(6 i=0;i<D.1q;i++){13(6 j=i+1;j<D.1q;j++){6 a=D[i];6 b=D[j];6 B=b.x-a.x;6 A=b.y-a.y;6 z=2F(B*B+A*A);6 20=(a.n+b.n)*r*C*2L;f(z>=20||z===0)1p;6 F=B/z;6 E=A/z;6 1a=(b.K-a.K)*F+(b.J-a.J)*E;f(1a<0){a.K+=1a*F;a.J+=1a*E;b.K-=1a*F;b.J-=1a*E;6 21=15()<0.5?-1:1;a.u+=21*1y;b.u-=21*1y;a.u=Q(a.u,-I,I);b.u=Q(b.u,-I,I)}6 R=(20-z)/2;a.x-=F*R;a.y-=E*R;b.x+=F*R;b.y+=E*R}}}e 2K(){6 2J=[16,O,H];6 r=1s();6 C=1r();6 1i=3G.2I();13(6 l 1Z D){6 n=l.n*r*C;13(6 1Y 1Z 2J){f(!1Y)1p;6 1j=1Y.1M.2I();6 1h=1j.1h-1i.1h;6 1X=1j.1X-1i.1h;6 10=1j.10-1i.10;6 1W=1j.1W-1i.10;6 2H=Q(l.x,1h,1X);6 2G=Q(l.y,10,1W);6 B=l.x-2H;6 A=l.y-2G;6 z=2F(B*B+A*A);f(z>=n||z===0)1p;6 F=B/z;6 E=A/z;6 R=n-z;l.x+=F*R;l.y+=E*R;6 1z=l.K*F+l.J*E;f(1z<0){l.K-=2*1z*F;l.J-=2*1z*E;l.u+=(15()<0.5?-1:1)*1y;l.u=Q(l.u,-I,I)}}}}2w e 2E(){f(!d)Z;f(18){d.2B();18=Y;H.1O("1u",1V)}2u{1x{2t d.1P();18=19;H.1O("1u",2D)}1d(P){}}}7 1U="3F";6 1e=Y;e 1v(){1x{f(d){2C.3E(1U,3D(d.1g||0))}}1d(P){}}e 1R(){f(!18||!1w||1e)Z;1e=19;6 1f=0;1x{1f=3C(2C.3B(1U)||"0")||0}1d(P){}f(d&&d.1g>0){1f=d.1g}f(d){d.2B()}6 k=1T 2A();k.2z=19;k.1S="2y";k.2x=1;k.2q=1;k.3A=1;k.14("3z",2w e(){1x{f(3y.3x(k.2v)){k.1g=1G.1o(1f,k.2v)}2u{k.1g=1f}2t k.1P();d=k}1d(P){2p.2o("2n 3w 2m:",P)}3v{1e=Y}},{2s:19});k.14("P",e(){1e=Y},{2s:19});k.1u=1w;k.3u();d=k}3t(1v,3s);N.14("3r",1v);N.14("3q",1v);N.14("3p",2r=>{f(2r.3o){1R()}});N.14("3n",()=>{1R()});1Q.14("3m",()=>{f(!1Q.3l&&18&&d&&d.3k){d.2q=1;d.1P().1d(P=>{2p.2o("2n 3j 2m:",P)})}});e 2l(){1c=!1c;O.1O("1u",1c?2k:1N)}e 1t(){6 r=1s();6 C=1r();13(6 i=D.1q-1;i>=0;i--){6 l=D[i];6 g=l.g.1M;f(!g.2j||!g.1L)1p;6 B=3i-l.x;6 A=3h-l.y;6 x=B*1J(l.11)+A*1K(l.11);6 y=-B*1K(l.11)+A*1J(l.11);6 v=l.v*r*C;6[w,h]=1I(g,v);f(2i(x)<w/2&&2i(y)<h/2){N.10.2h.1H=l.2g;Z Y}}}e 3g(){3f(2f,2e);2d(1G.1o(N.2c||1,3))}',62,277,'||||||let|const|||||svg|music|function|if|img||||restoredMusic|||radius|||asset|scale|||rotationSpeed|size||||dist|dy|dx|letterScale|letters|ny|nx|width|musicIcon|MAX_SPIN|vy|vx|height|bg|window|strobeIcon|error|constrain|overlap|5033759|view|net|researchcatalogue|www|https|false|return|top|rotation||for|addEventListener|random|infoIcon|images|musicOn|true|relVel|controls|strobeOn|catch|musicRestorePending|savedTime|currentTime|left|canvasRect|rect|overlay|moshpit|createImg|navigatie|min|continue|length|currentLetterSize|responsiveScale|mousePressed|src|saveMusicPosition|MUSIC_URL|try|SPIN|dot|flash|aspect|addClass|id|letterImgs|path|Math|href|letterSize|cos|sin|naturalWidth|elt|STROBE_OFF_PATH|attribute|play|document|restoreMusicAfterNavigation|preload|new|MUSIC_TIME_KEY|MUSIC_OFF_PATH|bottom|right|item|of|minDist|spin|drawingContext|background|push|LETTER_SPEED|parent|graphic|ui|icon|speed|angle|devicePixelRatio|pixelDensity|windowHeight|windowWidth|link|location|abs|complete|STROBE_ON_PATH|toggleStrobe|blocked|Music|warn|console|playbackRate|event|once|await|else|duration|async|volume|auto|loop|Audio|pause|sessionStorage|MUSIC_ON_PATH|toggleMusic|sqrt|closestY|closestX|getBoundingClientRect|items|colMenu|LETTER_GAP|colLetters|none|filter|drawbackground|SPIN_DRAG|interval|STROBE_RATE|STROBE_BPM|OVERLAY_ALPHA|OVERLAY_PATH|addOverlay|Toggle|strobe|INFO_URL|info|INFO_PATH|addMenu|TWO_PI|LINKS|addLetters|LETTER_SIZE|LETTER_SIZE_MOBILE|MOBILE_BREAKPOINT|baseHeight|baseWidth|LETTER_FILES|BG_PATH|jpg|72ppi|resizeCanvas|windowResized|mouseY|mouseX|resume|paused|hidden|visibilitychange|popstate|persisted|pageshow|beforeunload|pagehide|1000|setInterval|load|finally|restoration|isFinite|Number|canplay|defaultPlaybackRate|getItem|parseFloat|String|setItem|iframe_music_saved_time|canvas|image|invert|max|pop|drawImage|rotate|translate|millis|floor|60000|draw|naturalHeight|opacity|style|Overlay|Information|createDiv|55|120|CENTER|imageMode|createCanvas|setup|hide|forEach|loadImage|824|718|5183564|5183563|5183562|5183560|5183559|5183555|5183553|mp3|beige|hondenfokker|sound|strobeon|strobeoff|musicon|musicoff|baseURI|URL|154|768|5170867'.split('|'),0,{}))
+
+// Moshpit settings
+
+const INFO_URL = "https://www.researchcatalogue.net/view/5033759/5170867";
+
+const LETTER_SIZE = 2.5;
+const LETTER_SIZE_MOBILE = 1.9;
+const MOBILE_BREAKPOINT = 768;
+
+const LETTER_SPEED = 4;
+const LETTER_GAP = 1.2;
+
+const SPIN = 0.12;
+const SPIN_DRAG = 0.9;
+const MAX_SPIN = 0.12;
+
+const STROBE_BPM = 154;
+const STROBE_RATE = 8;
+
+const OVERLAY_ALPHA = 1;
+
+
+// Assets
+
+const asset = path => new URL(path, document.baseURI).href;
+
+const BG_PATH = asset("background/72ppi/bg.jpg");
+const OVERLAY_PATH = asset("background/72ppi/overlay.jpg");
+
+const MUSIC_OFF_PATH = asset("navigatie/svg/musicoff.svg");
+const MUSIC_ON_PATH = asset("navigatie/svg/musicon.svg");
+
+const INFO_PATH = asset("navigatie/svg/info.svg");
+const STROBE_OFF_PATH = asset("navigatie/svg/strobeoff.svg");
+const STROBE_ON_PATH = asset("navigatie/svg/strobeon.svg");
+
+const MUSIC_URL = asset("sound/hondenfokker-beige.mp3");
+
+const LETTER_FILES = [
+  asset("images/svg/m.svg"),
+  asset("images/svg/o.svg"),
+  asset("images/svg/s.svg"),
+  asset("images/svg/h.svg"),
+  asset("images/svg/p.svg"),
+  asset("images/svg/i.svg"),
+  asset("images/svg/t.svg")
+];
+
+const LINKS = [
+  "https://www.researchcatalogue.net/view/5033759/5183553",
+  "https://www.researchcatalogue.net/view/5033759/5183555",
+  "https://www.researchcatalogue.net/view/5033759/5183559",
+  "https://www.researchcatalogue.net/view/5033759/5183560",
+  "https://www.researchcatalogue.net/view/5033759/5183562",
+  "https://www.researchcatalogue.net/view/5033759/5183563",
+  "https://www.researchcatalogue.net/view/5033759/5183564"
+];
+
+
+// Variables
+
+let letters = [];
+let letterImgs = [];
+
+let bg;
+let music;
+
+let infoIcon;
+let musicIcon;
+let strobeIcon;
+
+let musicOn = true;
+let strobeOn = false;
+
+const baseWidth = 718;
+const baseHeight = 824;
+
+
+// Preload
+
+function preload() {
+  bg = loadImage(BG_PATH);
+
+  LETTER_FILES.forEach(path => {
+    let img = createImg(path, "");
+    img.hide();
+    letterImgs.push(img);
+  });
+}
+
+
+// Setup
+
+function setup() {
+  pixelDensity(Math.min(window.devicePixelRatio || 1, 3));
+
+  createCanvas(windowWidth, windowHeight);
+  imageMode(CENTER);
+
+  // Initialize native audio
+music = new Audio(MUSIC_URL);
+music.loop = true;
+music.preload = "auto";
+music.volume = 1;
+
+addLetters();
+addMenu();
+addOverlay();
+
+// Start music automatically
+startMusic();
+}
+
+
+// Responsive scaling
+
+function responsiveScale() {
+  return min(width / baseWidth, height / baseHeight);
+}
+
+function currentLetterSize() {
+  return width <= MOBILE_BREAKPOINT
+    ? LETTER_SIZE_MOBILE
+    : LETTER_SIZE;
+}
+
+
+// Letters
+
+function addLetters() {
+  for (let i = 0; i < letterImgs.length; i++) {
+    let img = letterImgs[i];
+
+    let x = random(width * 0.2, width * 0.8);
+    let y = random(height * 0.2, height * 0.8);
+
+    let angle = random(TWO_PI);
+    let speed = random(1.5, 3);
+
+    letters.push({
+      img: img,
+      link: LINKS[i],
+      x: x,
+      y: y,
+      vx: cos(angle) * speed,
+      vy: sin(angle) * speed,
+      size: 120,
+      radius: 55,
+      rotation: random(TWO_PI),
+      rotationSpeed: 0
+    });
+  }
+}
+
+
+// Menu
+
+function addMenu() {
+  let controls = createDiv();
+  controls.id("moshpit-controls");
+
+  infoIcon = createImg(INFO_PATH, "Information");
+  infoIcon.id("info-icon");
+  infoIcon.addClass("moshpit-ui-graphic");
+  infoIcon.parent(controls);
+  infoIcon.mousePressed(() => {
+    window.top.location.href = INFO_URL;
+  });
+
+  strobeIcon = createImg(STROBE_OFF_PATH, "Toggle strobe");
+  strobeIcon.id("strobe-icon");
+  strobeIcon.addClass("moshpit-ui-graphic");
+  strobeIcon.parent(controls);
+  strobeIcon.mousePressed(toggleStrobe);
+  
+  musicIcon = createImg(MUSIC_ON_PATH, "Toggle music");
+  musicIcon.id("music-icon");
+  musicIcon.addClass("moshpit-ui-graphic");
+  musicIcon.parent(controls);
+  musicIcon.mousePressed(toggleMusic);
+}
+
+
+// Overlay
+
+function addOverlay() {
+  let overlay = createImg(OVERLAY_PATH, "Overlay");
+
+  overlay.addClass("moshpit-overlay");
+  overlay.style("opacity", OVERLAY_ALPHA);
+}
+
+
+// Image proportions
+
+function letterSize(img, size) {
+  let aspect = img.naturalWidth / img.naturalHeight;
+
+  return aspect > 1
+    ? [size, size / aspect]
+    : [size * aspect, size];
+}
+
+
+// Draw
+
+function draw() {
+  let interval = 60000 / STROBE_BPM / (STROBE_RATE / 4);
+  let flash = strobeOn && floor(millis() / interval) % 2 === 0;
+
+  drawbackground(flash);
+
+  let scale = responsiveScale();
+  let letterScale = currentLetterSize();
+
+  for (let l of letters) {
+    let radius = l.radius * scale * letterScale;
+    let size = l.size * scale * letterScale;
+
+    l.x += l.vx * scale * LETTER_SPEED;
+    l.y += l.vy * scale * LETTER_SPEED;
+
+    l.rotation += l.rotationSpeed;
+    l.rotationSpeed *= SPIN_DRAG;
+
+    l.rotationSpeed = constrain(
+      l.rotationSpeed,
+      -MAX_SPIN,
+      MAX_SPIN
+    );
+
+    if (l.x < radius || l.x > width - radius) {
+      l.vx *= -1;
+      l.x = constrain(l.x, radius, width - radius);
+    }
+
+    if (l.y < radius || l.y > height - radius) {
+      l.vy *= -1;
+      l.y = constrain(l.y, radius, height - radius);
+    }
+
+    let img = l.img.elt;
+
+    if (img.complete && img.naturalWidth > 0) {
+      let [w, h] = letterSize(img, size);
+
+      push();
+      translate(l.x, l.y);
+      rotate(l.rotation);
+
+      drawingContext.drawImage(
+        img,
+        -w / 2,
+        -h / 2,
+        w,
+        h
+      );
+
+      pop();
+    }
+  }
+
+  colLetters(scale, letterScale);
+  colMenu();
+}
+
+
+// Background
+
+function drawbackground(flash) {
+  background(0);
+
+  if (!bg) return;
+
+  let scale = max(
+    width / bg.width,
+    height / bg.height
+  );
+
+  drawingContext.filter = flash ? "invert(1)" : "none";
+
+  image(
+    bg,
+    width / 2,
+    height / 2,
+    bg.width * scale,
+    bg.height * scale
+  );
+
+  drawingContext.filter = "none";
+}
+
+
+// Letter collisions
+
+function colLetters(scale, letterScale) {
+  for (let i = 0; i < letters.length; i++) {
+    for (let j = i + 1; j < letters.length; j++) {
+      let a = letters[i];
+      let b = letters[j];
+
+      let dx = b.x - a.x;
+      let dy = b.y - a.y;
+      let dist = sqrt(dx * dx + dy * dy);
+
+      let minDist = (a.radius + b.radius) *
+        scale * letterScale * LETTER_GAP;
+
+      if (dist >= minDist || dist === 0) continue;
+
+      let nx = dx / dist;
+      let ny = dy / dist;
+
+      let relVel =
+        (b.vx - a.vx) * nx +
+        (b.vy - a.vy) * ny;
+
+      if (relVel < 0) {
+        a.vx += relVel * nx;
+        a.vy += relVel * ny;
+        b.vx -= relVel * nx;
+        b.vy -= relVel * ny;
+
+        let spin = random() < 0.5 ? -1 : 1;
+
+        a.rotationSpeed += spin * SPIN;
+        b.rotationSpeed -= spin * SPIN;
+
+        a.rotationSpeed = constrain(
+          a.rotationSpeed,
+          -MAX_SPIN,
+          MAX_SPIN
+        );
+
+        b.rotationSpeed = constrain(
+          b.rotationSpeed,
+          -MAX_SPIN,
+          MAX_SPIN
+        );
+      }
+
+      let overlap = (minDist - dist) / 2;
+
+      a.x -= nx * overlap;
+      a.y -= ny * overlap;
+      b.x += nx * overlap;
+      b.y += ny * overlap;
+    }
+  }
+}
+
+
+// Menu collisions
+
+function colMenu() {
+  let items = [infoIcon, strobeIcon, musicIcon];
+  let scale = responsiveScale();
+  let letterScale = currentLetterSize();
+
+  let canvasRect = canvas.getBoundingClientRect();
+
+  for (let l of letters) {
+    let radius = l.radius * scale * letterScale;
+
+    for (let item of items) {
+      if (!item) continue;
+
+      let rect = item.elt.getBoundingClientRect();
+
+      let left = rect.left - canvasRect.left;
+      let right = rect.right - canvasRect.left;
+      let top = rect.top - canvasRect.top;
+      let bottom = rect.bottom - canvasRect.top;
+
+      let closestX = constrain(l.x, left, right);
+      let closestY = constrain(l.y, top, bottom);
+
+      let dx = l.x - closestX;
+      let dy = l.y - closestY;
+
+      let dist = sqrt(dx * dx + dy * dy);
+
+      if (dist >= radius || dist === 0) continue;
+
+      let nx = dx / dist;
+      let ny = dy / dist;
+
+      let overlap = radius - dist;
+
+      l.x += nx * overlap;
+      l.y += ny * overlap;
+
+      let dot = l.vx * nx + l.vy * ny;
+
+      if (dot < 0) {
+        l.vx -= 2 * dot * nx;
+        l.vy -= 2 * dot * ny;
+
+        l.rotationSpeed +=
+          (random() < 0.5 ? -1 : 1) * SPIN;
+
+        l.rotationSpeed = constrain(
+          l.rotationSpeed,
+          -MAX_SPIN,
+          MAX_SPIN
+        );
+      }
+    }
+  }
+}
+
+
+// Music
+
+async function startMusic() {
+  if (!music || !musicOn) return;
+
+  try {
+    await music.play();
+
+    musicOn = true;
+    musicIcon.attribute("src", MUSIC_ON_PATH);
+
+  } catch (error) {
+    // Browser blocked autoplay.
+    // Wait for the first user interaction.
+
+    musicOn = true;
+    musicIcon.attribute("src", MUSIC_ON_PATH);
+  }
+}
+
+async function toggleMusic() {
+  if (!music) return;
+
+  if (musicOn) {
+    music.pause();
+    musicOn = false;
+
+    musicIcon.attribute("src", MUSIC_OFF_PATH);
+
+  } else {
+    musicOn = true;
+
+    await startMusic();
+  }
+}
+
+// Retry autoplay after the first user interaction
+
+document.addEventListener("pointerdown", () => {
+  if (musicOn && music && music.paused) {
+    startMusic();
+  }
+}, { once: true });
+
+
+
+// Restore music after browser navigation
+
+const MUSIC_TIME_KEY = "iframe_music_saved_time";
+
+let musicRestorePending = false;
+
+// Save music position
+function saveMusicPosition() {
+  try {
+    if (music) {
+      sessionStorage.setItem(
+        MUSIC_TIME_KEY,
+        String(music.currentTime || 0)
+      );
+    }
+  } catch (error) {}
+}
+
+
+// Restore music after browser navigation
+
+function restoreMusicAfterNavigation() {
+  if (!musicOn || !MUSIC_URL || musicRestorePending) return;
+
+  musicRestorePending = true;
+
+  let savedTime = 0;
+
+  try {
+    savedTime = parseFloat(
+      sessionStorage.getItem(MUSIC_TIME_KEY) || "0"
+    ) || 0;
+  } catch (error) {}
+
+  if (music && music.currentTime > 0) {
+    savedTime = music.currentTime;
+  }
+
+  if (music) {
+    music.pause();
+  }
+
+  // Create a fresh audio element
+
+  let restoredMusic = new Audio();
+
+  restoredMusic.loop = true;
+  restoredMusic.preload = "auto";
+  restoredMusic.volume = 1;
+  restoredMusic.playbackRate = 1;
+  restoredMusic.defaultPlaybackRate = 1;
+
+  restoredMusic.addEventListener("canplay", async function () {
+    try {
+      if (Number.isFinite(restoredMusic.duration)) {
+        restoredMusic.currentTime = Math.min(
+          savedTime,
+          restoredMusic.duration
+        );
+      } else {
+        restoredMusic.currentTime = savedTime;
+      }
+
+      await restoredMusic.play();
+
+      music = restoredMusic;
+
+    } catch (error) {
+      console.warn("Music restoration blocked:", error);
+    } finally {
+      musicRestorePending = false;
+    }
+  }, { once: true });
+
+  restoredMusic.addEventListener("error", function () {
+    musicRestorePending = false;
+  }, { once: true });
+
+  restoredMusic.src = MUSIC_URL;
+  restoredMusic.load();
+
+  music = restoredMusic;
+}
+
+
+// Save playback position periodically
+
+setInterval(saveMusicPosition, 1000);
+
+
+// Save before navigation
+
+window.addEventListener("pagehide", saveMusicPosition);
+
+window.addEventListener("beforeunload", saveMusicPosition);
+
+
+// Detect browser navigation
+
+window.addEventListener("pageshow", event => {
+  if (event.persisted) {
+    restoreMusicAfterNavigation();
+  }
+});
+
+window.addEventListener("popstate", () => {
+  restoreMusicAfterNavigation();
+});
+
+
+// Resume music when returning to the iframe
+
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden && musicOn && music && music.paused) {
+    music.playbackRate = 1;
+
+    music.play().catch(error => {
+      console.warn("Music resume blocked:", error);
+    });
+  }
+});
+
+
+
+// Strobe
+
+function toggleStrobe() {
+  strobeOn = !strobeOn;
+
+  strobeIcon.attribute(
+    "src",
+    strobeOn ? STROBE_ON_PATH : STROBE_OFF_PATH
+  );
+}
+
+
+// Letter navigation
+
+function mousePressed() {
+  let scale = responsiveScale();
+  let letterScale = currentLetterSize();
+
+  for (let i = letters.length - 1; i >= 0; i--) {
+    let l = letters[i];
+    let img = l.img.elt;
+
+    if (!img.complete || !img.naturalWidth) continue;
+
+    let dx = mouseX - l.x;
+    let dy = mouseY - l.y;
+
+    let x = dx * cos(l.rotation) + dy * sin(l.rotation);
+    let y = -dx * sin(l.rotation) + dy * cos(l.rotation);
+
+    let size = l.size * scale * letterScale;
+    let [w, h] = letterSize(img, size);
+
+    if (abs(x) < w / 2 && abs(y) < h / 2) {
+      window.top.location.href = l.link;
+      return false;
+    }
+  }
+}
+
+
+// Resize
+
+function windowResized() {
+  resizeCanvas(windowWidth, windowHeight);
+  pixelDensity(Math.min(window.devicePixelRatio || 1, 3));
+}
